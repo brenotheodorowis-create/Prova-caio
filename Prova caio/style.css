@@ -1,0 +1,31 @@
+a p{
+    background-color: rgb(62, 0, 206);
+    padding: 15px 0;
+    width: 20%;
+    color: rgb(255, 255, 255);
+    font-weight: bold;
+    border-radius: 50px;
+    text-align: center;
+    transition: 1s all;
+    cursor: pointer;
+    margin: 20px auto;
+}
+
+h1{
+    text-align: center;
+}
+
+a p:hover{
+    background-color: rgb(255, 0, 0);
+    transform: scale(1.2);
+}
+
+body {
+    background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSpY2W5OZ9tlD7Ed6jeXZVPt8u-VFqBorh9gwnsnJB4mbmo2lcyUlGUJf4Y&s=10");
+    background-size: 35%;
+}
+
+h1 {
+     color: rgb(255, 255, 255);
+
+}
